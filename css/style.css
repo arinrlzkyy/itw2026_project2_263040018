@@ -49,3 +49,19 @@
         text-transform: uppercase;
         position: relative;
     }
+
+    .navbar .nav-menu li a::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        left: 0;
+        background-color: #d4af37;
+        bottom: -4px;  
+        transition: width 0.3s;
+    }
+
+    .navbar .nav-menu li a:hover:after {
+        width: 100%;
+
+    }
