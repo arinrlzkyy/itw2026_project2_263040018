@@ -7,16 +7,45 @@
     body {
         font-family: "Crimson Text", serif;
         line-height: 1.6;
-        background-color: #2b0b13;
+        background-color: #0d0d0d;
         color: #fff;      
     }
 
     .navbar {
-        background-color: rgb(47, 41, 41);
+        background-color: black;
         padding: 15px 50px;
         overflow: auto;
         position: sticky;
         top: 0;
         z-index: 1000;
-        border-bottom: 2px solid gold;
+        border-bottom: 2px solid #d4af37;
+    }
+
+    .navbar .nav-logo {
+        float: left;
+        color: #d4af37;
+        font-size: 24px;
+        text-decoration: none;
+        letter-spacing: 1px;
+        font-weight: bold;
+    }
+
+    .navbar .nav-menu {
+        float: right;
+        list-style: none;
+        margin-top: 5px;
+    }
+
+    .navbar .nav-menu li {
+        display: inline-block;
+        margin-left: 25px;
+    }
+
+    .navbar .nav-menu li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+        text-transform: uppercase;
+        position: relative;
     }
