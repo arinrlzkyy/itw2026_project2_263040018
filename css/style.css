@@ -11,12 +11,15 @@
         color: #fff;      
     }
 
+    /*=====================
+        NAVBAR UNTUK MENU
+    =======================*/
     .navbar {
         background-color: black;
         padding: 15px 50px;
         overflow: auto;
         position: sticky;
-        top: 0;
+        top: 16px;
         z-index: 1000;
         border-bottom: 2px solid #d4af37;
     }
@@ -64,6 +67,30 @@
     .navbar .nav-menu li a:hover:after {
         width: 100%;
 
+    }
+
+    main {
+        max-width: 1300px;
+        width: 100%;
+        margin: 150px auto;
+        padding: 20px;
+    }
+
+    main section {
+        margin-bottom: 40px;
+    }
+
+    /*============================
+        Beranda bagian index html
+    ==============================*/
+
+    #beranda {
+        background: url('../img/background/background-unplash.webp') center / cover no-repeat;
+        display: flex;
+        gap: 20px;
+        padding: 150px 50px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px grey;
     }
 
     
